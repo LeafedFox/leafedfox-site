@@ -17,7 +17,7 @@ import MainSidebar from './components/MainSidebar.vue'
   </header>
   <hr class="lg:hidden"/>
 
-  <RouterView class="max-h-screen overflow-y-scroll lg:py-8"/>
+  <RouterView class="max-h-screen overflow-y-auto lg:py-8"/>
 </template>
 
 <style scoped>
