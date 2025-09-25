@@ -7,11 +7,12 @@ import MainSidebar from './components/MainSidebar.vue'
 <template>
   <header>
     <div class="wrapper">
-      <MainSidebar />
+      <MainSidebar/>
 
       <nav class="flex gap-4 my-4">
         <RouterLink class="hover:text-pink-50 hover:underline" active-class="font-bold underline" to="/">Home</RouterLink>
         <RouterLink class="hover:text-pink-50 hover:underline" active-class="font-bold underline" to="/projects">Projects</RouterLink>
+        <RouterLink class="hover:text-pink-50 hover:underline" active-class="font-bold underline" to="/credits">Credits</RouterLink>
       </nav>
     </div>
   </header>
