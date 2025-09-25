@@ -19,7 +19,7 @@ const { localisedTime } = useTime('Europe/London')
     </p>
     </div>
     <div>
-    <h2 class="text-lg text-pink-300 font-medium">useful information</h2>
+    <h2 class="text-lg text-pink-300 font-bold">useful information</h2>
     <p><strong>Pronouns:</strong> she/they/it</p>
     <p><strong>TZ:</strong> Europe/London<br />(The time for me is: <span class="font-black">{{ localisedTime }}</span>)</p>
     </div>
