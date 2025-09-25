@@ -13,7 +13,10 @@ const { localisedTime } = useTime('Europe/London')
     <p class="text-4xl">
       🏳️‍⚧️🏳️‍🌈<span title="Yeah, I'm sorry. If it helps, I hate being british sooooo">🇬🇧</span>
     </p>
+    <p>
     <a href="https://leafedfox.xyz"><img class="badge mt-2 ml-1" src="@/assets/leafedfox_80x15.png"></a>
+    <a href="https://tgirl.dog"><img class="badge mt-2 ml-1" src="@/assets/tgirl-dog.png"></a>
+    </p>
     </div>
     <div>
     <h2 class="text-lg text-pink-300 font-medium">useful information</h2>
@@ -32,6 +35,7 @@ img.badge {
     image-rendering: pixelated;                 /* Universal support since 2021   */
     image-rendering: optimize-contrast;         /* CSS3 Proposed                  */
     -ms-interpolation-mode: nearest-neighbor;   /* IE8+                           */
-
+    display: inline;
+    margin-right: 0.5rem;
 }
 </style>
