@@ -1,0 +1,125 @@
+/* ── Neopets theme ── */
+
+[data-theme="neopets"] body {
+  background: #FFF9C4;
+  color: #333333;
+  font-family: 'Arial', sans-serif;
+  text-transform: none;
+}
+
+[data-theme="neopets"] #app {
+  background: #FFFDE7;
+  border: 4px solid #FF6600;
+  outline: 2px solid #FFCC00;
+  max-width: 1200px;
+  padding: 1rem 1.5rem;
+  text-transform: none;
+}
+
+/* Accent color overrides */
+
+[data-theme="neopets"] .text-pink-400 {
+  color: #CC6600;
+}
+
+[data-theme="neopets"] .text-pink-300 {
+  color: #006699;
+}
+
+[data-theme="neopets"] .text-pink-50 {
+  color: #CC6600;
+}
+
+[data-theme="neopets"] .hover\:text-pink-50:hover {
+  color: #CC6600;
+}
+
+[data-theme="neopets"] .text-gray-400 {
+  color: #888888;
+}
+
+[data-theme="neopets"] .text-gray-200 {
+  color: #333333;
+}
+
+/* Buttons */
+
+[data-theme="neopets"] .bg-pink-400 {
+  background-color: #FFCC00;
+  color: #333333;
+  border: 2px solid #FF6600;
+}
+
+[data-theme="neopets"] .hover\:bg-pink-500:hover {
+  background-color: #FF9900;
+  color: #333333;
+  border-color: #CC6600;
+}
+
+[data-theme="neopets"] .text-white {
+  color: #333333;
+}
+
+/* Nav links */
+
+[data-theme="neopets"] nav a {
+  color: #006699;
+  font-weight: bold;
+  text-transform: none;
+}
+
+[data-theme="neopets"] nav a:hover,
+[data-theme="neopets"] nav a.router-link-active {
+  color: #CC6600;
+}
+
+/* Section headings get a fun underline */
+
+[data-theme="neopets"] h2.text-pink-300::after,
+[data-theme="neopets"] h3.text-pink-300::after {
+  content: ' ★';
+  color: #FFCC00;
+}
+
+/* Horizontal rule */
+
+[data-theme="neopets"] hr {
+  border-color: #FF6600;
+  border-width: 2px;
+}
+
+/* Decorative border on the sidebar/header area */
+
+[data-theme="neopets"] header {
+  border-bottom: 3px dashed #FFCC00;
+  padding-bottom: 0.5rem;
+}
+
+/* ── Neopets theme switcher style ── */
+
+[data-theme="neopets"] .theme-switcher {
+  background: #FFCC00;
+  border: 3px solid #FF6600;
+  font-family: 'Arial', sans-serif;
+  font-size: 0.8rem;
+  color: #333;
+  gap: 6px;
+  border-radius: 8px;
+}
+
+[data-theme="neopets"] .theme-switcher button {
+  background: #FFF9C4;
+  border: 2px solid #FF6600;
+  color: #333;
+  font-size: 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  text-transform: none;
+}
+
+[data-theme="neopets"] .theme-switcher button:hover,
+[data-theme="neopets"] .theme-switcher button.active {
+  background: #FF9900;
+  color: #fff;
+  border-color: #CC6600;
+}

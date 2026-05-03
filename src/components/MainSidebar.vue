@@ -1,9 +1,8 @@
 <script setup>
-
-// Get the current time in Europe/London
+import { ref } from 'vue'
 import { useTime } from '@/composables/useTime.js'
 const { localisedTime } = useTime('Europe/London')
-
+const infoOpen = ref(false)
 </script>
 
 <template>
@@ -19,9 +18,17 @@ const { localisedTime } = useTime('Europe/London')
     </p>
     </div>
     <div>
-    <h2 class="text-lg text-pink-300 font-bold">useful information</h2>
-    <p><strong>Pronouns:</strong> she/they/it</p>
-    <p><strong>TZ:</strong> Europe/London<br />(The time for me is: <span class="font-black">{{ localisedTime }}</span>)</p>
+    <h2
+      class="text-lg text-pink-300 font-bold flex justify-between items-center cursor-pointer lg:cursor-default"
+      @click="infoOpen = !infoOpen"
+    >
+      useful information
+      <span class="lg:hidden text-xs">{{ infoOpen ? '▾' : '▸' }}</span>
+    </h2>
+    <div :class="{ 'hidden lg:block': !infoOpen }">
+      <p><strong>Pronouns:</strong> she/they/it</p>
+      <p><strong>TZ:</strong> Europe/London<br />(The time for me is: <span class="font-black">{{ localisedTime }}</span>)</p>
+    </div>
     </div>
   </div>
 </template>

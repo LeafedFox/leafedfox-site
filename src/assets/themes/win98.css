@@ -1,0 +1,393 @@
+/* ── Win98 theme ── */
+
+[data-theme="win98"] body {
+  background: #008080;
+  color: #000000;
+  font-family: 'Arial', sans-serif;
+  text-transform: none;
+  display: block;
+  height: auto;
+  overflow: hidden;
+}
+
+[data-theme="win98"] #app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  max-height: none;
+  max-width: 100%;
+  padding: 1.5rem;
+  gap: 0;
+  background: #008080;
+  text-transform: none;
+}
+
+/* ── Window chrome ── */
+
+.win98-window {
+  background: #c0c0c0;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #808080;
+  border-bottom: 2px solid #808080;
+  box-shadow: 1px 1px 0 #000000;
+  width: 100%;
+  max-width: 860px;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+}
+
+.win98-titlebar {
+  background: linear-gradient(to right, #000080, #1084d0);
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 0.85rem;
+  padding: 3px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  user-select: none;
+}
+
+.win98-titlebar-left {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.win98-controls {
+  display: flex;
+  gap: 2px;
+}
+
+.win98-controls button {
+  width: 16px;
+  height: 14px;
+  background: #c0c0c0;
+  color: #000000;
+  font-size: 0.6rem;
+  font-weight: bold;
+  border-top: 1px solid #ffffff;
+  border-left: 1px solid #ffffff;
+  border-right: 1px solid #808080;
+  border-bottom: 1px solid #808080;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 1;
+  text-transform: none;
+}
+
+.win98-controls button:active {
+  border-top: 1px solid #808080;
+  border-left: 1px solid #808080;
+  border-right: 1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+}
+
+.win98-menubar {
+  background: #c0c0c0;
+  border-bottom: 1px solid #808080;
+  display: flex;
+  gap: 0;
+  padding: 2px 4px;
+  font-size: 0.8rem;
+}
+
+.win98-menubar span {
+  padding: 1px 6px;
+  cursor: pointer;
+}
+
+.win98-menubar span:hover {
+  background: #000080;
+  color: #ffffff;
+}
+
+.win98-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.win98-sidebar-pane {
+  width: 220px;
+  min-width: 220px;
+  background: #c0c0c0;
+  border-right: 1px solid #808080;
+  padding: 8px;
+  overflow-y: auto;
+}
+
+.win98-content-pane {
+  flex: 1;
+  padding: 12px 16px;
+  background: #ffffff;
+  overflow-y: auto;
+  margin: 6px;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+/* ── Win98 nav ── */
+
+.win98-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 8px;
+}
+
+.win98-nav a {
+  display: block;
+  padding: 3px 8px;
+  font-size: 0.85rem;
+  color: #000000;
+  text-decoration: none;
+  background: #c0c0c0;
+  border-top: 1px solid #ffffff;
+  border-left: 1px solid #ffffff;
+  border-right: 1px solid #808080;
+  border-bottom: 1px solid #808080;
+  text-transform: none;
+}
+
+.win98-nav a:hover,
+.win98-nav a.router-link-active {
+  background: #000080;
+  color: #ffffff;
+  border-color: #000080;
+}
+
+/* ── Color overrides for Tailwind classes ── */
+
+[data-theme="win98"] .text-pink-400,
+[data-theme="win98"] h1.text-pink-400 {
+  color: #000080;
+}
+
+[data-theme="win98"] .text-pink-300 {
+  color: #1084d0;
+}
+
+[data-theme="win98"] .text-pink-50 {
+  color: #000080;
+}
+
+[data-theme="win98"] .hover\:text-pink-50:hover {
+  color: #000080;
+}
+
+[data-theme="win98"] .text-gray-400 {
+  color: #666666;
+}
+
+[data-theme="win98"] .bg-pink-400 {
+  background-color: #c0c0c0;
+  color: #000000;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #808080;
+  border-bottom: 2px solid #808080;
+}
+
+[data-theme="win98"] .hover\:bg-pink-500:hover {
+  background-color: #000080;
+  color: #ffffff;
+}
+
+[data-theme="win98"] .rounded {
+  border-radius: 0;
+}
+
+/* ── Mobile: stack sidebar above content ── */
+
+@media (max-width: 640px) {
+  .win98-window {
+    max-height: 90vh;
+  }
+  .win98-body {
+    flex-direction: column;
+  }
+  .win98-sidebar-pane {
+    width: 100%;
+    min-width: unset;
+    border-right: none;
+    border-bottom: 1px solid #808080;
+    padding: 6px 8px;
+  }
+  .win98-content-pane {
+    max-height: unset;
+    flex: 1;
+    overflow-y: auto;
+  }
+}
+
+/* ── Sidebar font size overrides ── */
+
+[data-theme="win98"] .win98-sidebar-pane .text-5xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+[data-theme="win98"] .win98-sidebar-pane .text-4xl {
+  font-size: 1.1rem;
+  line-height: 1.5rem;
+}
+
+/* ── Win98 theme switcher style ── */
+
+[data-theme="win98"] .theme-switcher {
+  background: #c0c0c0;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #808080;
+  border-bottom: 2px solid #808080;
+  padding: 4px 6px;
+  font-family: 'Arial', sans-serif;
+  font-size: 0.75rem;
+  color: #000;
+  gap: 4px;
+}
+
+[data-theme="win98"] .theme-switcher button {
+  background: #c0c0c0;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #808080;
+  border-bottom: 2px solid #808080;
+  color: #000;
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  cursor: pointer;
+  text-transform: none;
+  border-radius: 0;
+}
+
+[data-theme="win98"] .theme-switcher button:hover,
+[data-theme="win98"] .theme-switcher button.active {
+  background: #000080;
+  color: #fff;
+  border-color: #000080;
+}
+
+[data-theme="win98"] .theme-switcher button:active {
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+/* ── Win98 overflow scrollbars (scoped to content/sidebar panes) ── */
+
+.win98-content-pane::-webkit-scrollbar,
+.win98-sidebar-pane::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+  border-radius: 0 !important;
+}
+
+.win98-content-pane::-webkit-scrollbar-track,
+.win98-sidebar-pane::-webkit-scrollbar-track {
+  background-color: #808080;
+  border-radius: 0 !important;
+}
+
+.win98-content-pane::-webkit-scrollbar-thumb,
+.win98-sidebar-pane::-webkit-scrollbar-thumb {
+  background-color: #c0c0c0;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  border-radius: 0 !important;
+  min-height: 20px;
+}
+
+.win98-content-pane::-webkit-scrollbar-thumb:active,
+.win98-sidebar-pane::-webkit-scrollbar-thumb:active {
+  border-top: 2px solid #404040;
+  border-left: 2px solid #404040;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+/* Hide all button variants, then explicitly show only start/end ones */
+.win98-content-pane::-webkit-scrollbar-button,
+.win98-sidebar-pane::-webkit-scrollbar-button {
+  display: none;
+}
+
+.win98-content-pane::-webkit-scrollbar-button:vertical:start:decrement,
+.win98-sidebar-pane::-webkit-scrollbar-button:vertical:start:decrement,
+.win98-content-pane::-webkit-scrollbar-button:vertical:end:increment,
+.win98-sidebar-pane::-webkit-scrollbar-button:vertical:end:increment,
+.win98-content-pane::-webkit-scrollbar-button:horizontal:start:decrement,
+.win98-sidebar-pane::-webkit-scrollbar-button:horizontal:start:decrement,
+.win98-content-pane::-webkit-scrollbar-button:horizontal:end:increment,
+.win98-sidebar-pane::-webkit-scrollbar-button:horizontal:end:increment {
+  display: block;
+  background-color: #c0c0c0;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  width: 16px;
+  height: 16px;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.win98-content-pane::-webkit-scrollbar-button:vertical:start:decrement:active,
+.win98-sidebar-pane::-webkit-scrollbar-button:vertical:start:decrement:active,
+.win98-content-pane::-webkit-scrollbar-button:vertical:end:increment:active,
+.win98-sidebar-pane::-webkit-scrollbar-button:vertical:end:increment:active {
+  border-top: 2px solid #404040;
+  border-left: 2px solid #404040;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+.win98-content-pane::-webkit-scrollbar-button:vertical:start:decrement,
+.win98-sidebar-pane::-webkit-scrollbar-button:vertical:start:decrement {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpolygon points='8,5 13,11 3,11' fill='%23000000'/%3E%3C/svg%3E");
+}
+
+.win98-content-pane::-webkit-scrollbar-button:vertical:end:increment,
+.win98-sidebar-pane::-webkit-scrollbar-button:vertical:end:increment {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpolygon points='8,11 13,5 3,5' fill='%23000000'/%3E%3C/svg%3E");
+}
+
+.win98-content-pane::-webkit-scrollbar-button:horizontal:start:decrement,
+.win98-sidebar-pane::-webkit-scrollbar-button:horizontal:start:decrement {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpolygon points='5,8 11,3 11,13' fill='%23000000'/%3E%3C/svg%3E");
+}
+
+.win98-content-pane::-webkit-scrollbar-button:horizontal:end:increment,
+.win98-sidebar-pane::-webkit-scrollbar-button:horizontal:end:increment {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpolygon points='11,8 5,3 5,13' fill='%23000000'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.win98-content-pane::-webkit-scrollbar-corner,
+.win98-sidebar-pane::-webkit-scrollbar-corner {
+  background: #c0c0c0;
+}
+
+/* Firefox only — Chrome 121+ also supports scrollbar-color but it forces
+   rounded "fluent" scrollbars and overrides the webkit pseudo-elements above */
+@supports not selector(::-webkit-scrollbar) {
+  .win98-content-pane,
+  .win98-sidebar-pane {
+    scrollbar-color: #c0c0c0 #808080;
+    scrollbar-width: auto;
+  }
+}
